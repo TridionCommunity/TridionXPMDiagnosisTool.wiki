@@ -8,4 +8,4 @@ This wiki is separated into the following high level sections:
 2. Common problems
 3. Basic debugging techniques
 4. Alternative deployment scenarios
-5. Related links and acknowledgements
+5. Useful links
