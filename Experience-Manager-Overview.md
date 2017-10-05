@@ -1,10 +1,9 @@
-Welcome to the Tridion XPM Diagnosis Tool wiki.
+Experience Manager (XPM) is an editorial interface for an SDL Tridion content managed website that allows in-context editing of site content.
 
-Although this diagnosis tool aims to identify problems in your Experience Manager (XPM) and Session Preview implementations, a good understanding of this functionality and the underlying architecture are important for debugging.
+The screenshot below shows the XPM interface on a fully working SDL DXA website:
 
-This wiki is separated into the following high level sections:
+[Screenshot here]
 
-1. An overview of Experience Manager and Session Preview in SDL Web 8.5
-2. Common problems
-3. Basic debugging techniques
-4. Alternative deployment scenarios
+On top of the XPM functionality, Session Preview provides the following functionality:
+
+1. TBC...
